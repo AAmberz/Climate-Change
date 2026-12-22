@@ -2,9 +2,9 @@
 
 [Open the monthly report](monthly.csv) · [Source CSVs](Data_csv/) · [SQL analyses](Codes/)
 
-The report compares temperature, air quality and weather event labels across seven countries from January 2024 to December 2025. It describes the supplied sample. Its coverage and provenance do not support conclusions about national climate trends.
+The seven CSV files came from a YouTube tutorial that used AI-generated weather data. This project uses those examples to practice cleaning data and comparing monthly temperatures, air quality and weather events across seven countries. The dates run from January 2024 to December 2025. The figures don’t describe actual weather conditions.
 
-## One comparison
+## What counts as a weather event?
 
 In January 2024, the India sample had 93 observations. Mean temperature was 18.55 °C, mean AQI was 259.91 and 19 observations carried an event label. Each city-date row has equal weight. An event spanning several days or locations can appear several times.
 
